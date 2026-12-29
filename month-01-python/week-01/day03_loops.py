@@ -15,3 +15,15 @@ for amount in sample_amounts:
 print(f"Small transactions: {small_count}")
 print(f"Medium transactions: {medium_count}")
 print(f"Large transactions: {large_count}")
+
+print("\nWhile loop: sample loan repayment")
+
+sample_balance = 5000
+monthly_payment = 1500
+month = 1
+
+while sample_balance > 0:
+    payment = min(monthly_payment, sample_balance)
+    sample_balance -= payment
+    print(f"Month {month}: paid Rs {payment:,}, balance Rs {sample_balance:,}")
+    month += 1
